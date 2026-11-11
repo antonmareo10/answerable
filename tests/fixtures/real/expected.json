@@ -1,0 +1,125 @@
+{
+  "_about": "Hand-labelled form structure for each real worksheet. One entry per question a learner has to answer, in page order. 'q' is a short piece of the question text used to find it. 'type' is the form the question should get: choice (one radio group), checkbox (pick several), truefalse, blank (one field per blank; 'blanks' = how many), multi (one field per sub-part, row or item to match; 'parts' = how many), short or long (one free-text box; scored as the same thing). 'accept' lists other types that serve the learner equally well. Labels were written before any parser change and are not edited to fit the parser.",
+  "worksheets": {
+    "nws-atmosphere-quiz": {
+      "split": "dev",
+      "questions": [
+        { "q": "The gas which comprises most of the atmosphere", "type": "choice", "options": ["Oxygen", "Carbon", "Nitrogen", "Helium"] },
+        { "q": "The layer of the atmosphere where most", "type": "choice", "options": ["Stratosphere", "Troposphere", "Hemisphere", "Thermosphere"] },
+        { "q": "The boundary between the troposphere and stratosphere", "type": "choice", "options": ["tropopause", "stratopause", "mesopause", "tempopause"] },
+        { "q": "The tropopause is highest at the north", "type": "truefalse" },
+        { "q": "to breath on top of Mount Whitney", "type": "blank", "blanks": 2 },
+        { "q": "Moist air weighs less than dry air", "type": "truefalse" },
+        { "q": "You notice on a barometer that air pressure", "type": "choice", "options": ["Fog", "Drizzle", "Clear skies", "Thunderstorms"] },
+        { "q": "If you feel the heat in the handle", "type": "choice", "options": ["Radiation", "Convection", "Conduction"] },
+        { "q": "A sunburn is caused by which method", "type": "choice", "options": ["Radiation", "Convection", "Conduction"] },
+        { "q": "Light colored objects absorb radiation", "type": "blank", "blanks": 2 },
+        { "q": "At night, temperatures will normally be higher", "type": "truefalse" },
+        { "q": "The hydrologic cycle is", "type": "choice", "options": ["Evaporation, condensation, precipitation", "Convection, conduction, condensation", "Rain, sunshine, condensation"] },
+        { "q": "The brief cloud that forms when you exhale", "type": "choice", "options": ["Evaporation", "Condensation", "Precipitation", "Runoff"] },
+        { "q": "There is more water in the atmosphere than in glaciers", "type": "truefalse" }
+      ]
+    },
+    "census-normal-curve": {
+      "split": "dev",
+      "questions": [
+        { "q": "Examine the histogram in Item 1", "type": "long" },
+        { "q": "Approximately how many counties have populations", "type": "short" },
+        { "q": "Knowing that Item 1 represents a normal distribution", "type": "long" },
+        { "q": "Examine the following hypothetical data distribution", "type": "multi", "parts": 2 },
+        { "q": "Use Item 1, where the mean proportion", "type": "multi", "parts": 7 },
+        { "q": "Item 2: Percentage of Family Households shows", "type": "multi", "parts": 3 }
+      ]
+    },
+    "census-place-of-my-state": {
+      "split": "dev",
+      "questions": [
+        { "q": "I live in the state of", "type": "blank", "blanks": 2 },
+        { "q": "How old are you", "type": "short" },
+        { "q": "Are you a girl or a boy", "type": "short" },
+        { "q": "Complete the table below using the number", "type": "multi", "parts": 9 },
+        { "q": "Round your state", "type": "multi", "parts": 5 },
+        { "q": "look at population data for a state that is next to your state", "type": "blank", "blanks": 5 },
+        { "q": "Write an inequality statement", "type": "short" }
+      ]
+    },
+    "sta-ks2-gps-2019": {
+      "split": "dev",
+      "questions": [
+        { "q": "Tick the sentence that must end with a question mark", "type": "choice", "options": ["The teacher asked them what they were doing", "I wonder what time the next train arrives", "Did she play tennis on your team last year", "He asked if he could use my pen"] },
+        { "q": "Draw a line to match each word to the correct suffix", "type": "multi", "parts": 4 },
+        { "q": "Tick one box in each row to show whether", "type": "multi", "parts": 4 },
+        { "q": "Insert one comma in the correct place", "type": "short" },
+        { "q": "Draw a line to match each prefix", "type": "multi", "parts": 4 },
+        { "q": "Which sentence must not end with an exclamation mark", "type": "choice", "options": ["You really must wear a coat", "What a dreadful day I had", "What is the temperature now", "The wind is very strong today"] },
+        { "q": "Circle the correct word in each box", "type": "multi", "parts": 3 },
+        { "q": "Insert a relative pronoun to complete", "type": "short", "accept": ["blank"] },
+        { "q": "In which sentence is lock a verb", "type": "choice", "options": ["Aisha closed the box and fastened the lock.", "Make sure you lock the gate before you leave.", "I think I need to buy a new bike lock.", "The lock can only be opened with this special key."] },
+        { "q": "Insert a semi-colon in the correct place", "type": "short" },
+        { "q": "Insert a pair of brackets in the correct place", "type": "short" },
+        { "q": "What does the prefix multi- mean", "type": "choice", "options": ["some", "few", "all", "many"] }
+      ]
+    },
+    "nara-written-document": {
+      "split": "dev",
+      "questions": [
+        { "q": "TYPE OF DOCUMENT", "type": "choice", "options": ["Newspaper", "Map", "Advertisement", "Letter", "Telegram", "Congressional Record", "Patent", "Press Release", "Census Report", "Memorandum", "Report", "Other"] },
+        { "q": "UNIQUE PHYSICAL CHARACTERISTICS OF THE DOCUMENT", "type": "checkbox", "options": ["Interesting Letterhead", "Notations", "Handwritten", "RECEIVED stamp", "Typed", "Other", "Seals"] },
+        { "q": "DATE(S) OF DOCUMENT", "type": "short" },
+        { "q": "AUTHOR (OR CREATOR) OF THE DOCUMENT", "type": "multi", "parts": 2 },
+        { "q": "FOR WHAT AUDIENCE WAS THE DOCUMENT WRITTEN", "type": "short" },
+        { "q": "DOCUMENT INFORMATION", "type": "multi", "parts": 5 }
+      ]
+    },
+    "nara-perspective": {
+      "split": "dev",
+      "questions": [
+        { "q": "What type of primary source is this", "type": "short" },
+        { "q": "What do you notice first", "type": "long" },
+        { "q": "Who made it", "type": "short" },
+        { "q": "When was it made", "type": "short" },
+        { "q": "What personal or specific information is included", "type": "long" },
+        { "q": "Who is the intended audience", "type": "short" },
+        { "q": "What do you know about this primary source", "type": "long" },
+        { "q": "What else was happening at the time", "type": "long" },
+        { "q": "List details that reveal the creator", "type": "long" },
+        { "q": "Why was this primary source made", "type": "short" },
+        { "q": "What questions do you have that this primary source", "type": "long" },
+        { "q": "What evidence does the creator present", "type": "long" },
+        { "q": "What other perspectives should you get", "type": "long" },
+        { "q": "What perspective do you bring to this topic", "type": "long" }
+      ]
+    },
+    "census-histograms": {
+      "split": "holdout",
+      "questions": [
+        { "q": "Were there more family or nonfamily households", "type": "long" },
+        { "q": "What is the definition of a family household", "type": "short" },
+        { "q": "Decide whether each of the following makes up", "type": "multi", "parts": 6 },
+        { "q": "How many married couple householders", "type": "short" },
+        { "q": "largest number of female nonfamily householders", "type": "long" },
+        { "q": "largest number of female family householders", "type": "long" },
+        { "q": "Choose two rows of data", "type": "blank", "blanks": 2 },
+        { "q": "Draw a star next to each of your two rows", "type": "short" },
+        { "q": "Create two histograms", "type": "long" },
+        { "q": "In your Histogram A, which age range had the most", "type": "blank", "blanks": 1 },
+        { "q": "In your Histogram B, which age range had the most", "type": "blank", "blanks": 1 },
+        { "q": "In your Histogram A, which age range had the fewest", "type": "blank", "blanks": 1 },
+        { "q": "In your Histogram B, which age range had the fewest", "type": "blank", "blanks": 1 },
+        { "q": "Do your histograms have the same shape", "type": "long" },
+        { "q": "If your histograms have the same shape, or different", "type": "long" },
+        { "q": "Write a three-paragraph news article", "type": "long" }
+      ]
+    },
+    "im-g7-proportional-tables": {
+      "split": "holdout",
+      "questions": [
+        { "q": "When Han makes chocolate milk", "type": "multi", "parts": 4 },
+        { "q": "A certain shade of pink is created", "type": "multi", "parts": 2 },
+        { "q": "A map of a rectangular park", "type": "multi", "parts": 2 },
+        { "q": "Noah drew a scaled copy of Polygon P", "type": "long" },
+        { "q": "Select all the ratios that are equivalent", "type": "checkbox", "options": ["4:7", "8:15", "16:28", "2:3", "20:35"] }
+      ]
+    }
+  }
+}

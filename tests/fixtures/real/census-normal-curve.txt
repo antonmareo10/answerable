@@ -1,0 +1,99 @@
+                                                         STUDENT VERSION
+
+OVER THE HILL — AGING ON A NORMAL CURVE
+
+   Activity Items
+
+      The following items are part of this activity and appear at the end of this student version.
+          • Item 1: Percentage of Population Aged 65 and Older
+          • Item 2: Percentage of Family Households
+          • Item 3: Average Hours of Student Sleep on a School Night
+
+   Student Learning Objectives
+
+          • I will be able to estimate percentages based on a normal distribution using the “empirical rule.”
+          • I will be able to use a data set’s mean and standard deviation to fit it to a normal distribution.
+
+OVER THE HILL — AGING ON A NORMAL CURVE   STUDENT VERSION
+
+NAME:                DATE:       
+
+Part 1 – Examine a Normal Distribution
+
+   1. Examine the histogram in Item 1: Percentage of Population Aged 65 and Older, which shows data for all
+       counties that are designated by the U.S. Census Bureau in the United States. What do you notice?
+
+2. Approximately how many counties have populations in which roughly 24 percent of people are 65 and
+   older?
+
+3. Knowing that Item 1 represents a normal distribution, what values would you estimate for the median and
+   for the mean? Explain.
+
+CENSUS.GOV/SCHOOLS                        MATH | PAGE 1
+
+OVER THE HILL — AGING ON A NORMAL CURVE   STUDENT VERSION
+
+Part 2 – Estimate Values Using the “Empirical Rule”
+
+One reason to use a normal distribution model is to make estimates about data — especially data that are not
+readily available. The model gives statisticians confidence that the mean is equal to the median and that the
+empirical rule holds true. This rule, also called the “68-95-99.7 rule,” states that for normal distributions:
+
+   • Approximately 68 percent of the data are within one standard deviation (σ) of the mean (µ).
+   • Approximately 95 percent of the data are within two standard deviations (σ) of the mean (µ).
+   • Approximately 99.7 percent of the data are within three standard deviations (σ) of the mean (µ).
+In this activity, you will use the normal model and the empirical rule to find estimates for various data.
+
+   1. Examine the following hypothetical data distribution. The superintendent of a large county school system
+       believes that the SAT mathematics scores of high school seniors in her county follow an approximately
+       normal distribution. She knows that the mean score in her county is 510 and that the standard deviation
+       (SD) is 90, so she can use the empirical rule to make other estimates.
+
+CENSUS.GOV/SCHOOLS                        MATH | PAGE 2
+
+OVER THE HILL — AGING ON A NORMAL CURVE   STUDENT VERSION
+
+a. Fill in the normal curve below with values for µ and σ, and label each interval and the percentage of
+    data each comprises, based on the normal approximation of those values.
+
+   b. The superintendent wants to know: In this county, what percentage of students would you predict
+        would get an SAT math score between 600 and 690? Explain, and show your work.
+
+2. Use Item 1, where the mean proportion of people 65 and older in populations across all U.S. counties is
+   0.18 and the SD is 0.04, to answer the following questions and prompts. Note: Percentages are written as
+   proportions in this case — so, for example, 22 percent would be 0.22.
+
+CENSUS.GOV/SCHOOLS                        MATH | PAGE 3
+
+OVER THE HILL — AGING ON A NORMAL CURVE   STUDENT VERSION
+
+a. Fill in the normal curve below with values for µ and σ, and label each interval and the percentage of
+    data each comprises, based on the normal approximation of those values.
+
+b. Now find the values of µ - 3σ, µ - 2σ, and so on, showing your work below. Write these values in the
+    correct places on the normal curve as well.
+
+c. If we assume the normal model for these data, in about what percentage of counties would the
+    proportion of people 65 and older be more than 0.22? Show your work and explain your answer in the
+    context of the data.
+
+d. In about what percentage of counties would the proportion of people 65 and older be less than 0.14?
+    Explain, showing your work.
+
+CENSUS.GOV/SCHOOLS                        MATH | PAGE 4
+
+OVER THE HILL — AGING ON A NORMAL CURVE   STUDENT VERSION
+
+e. In about what percentage of counties would the proportion of people 65 and older be less than 0.10?
+    Explain, showing your work.
+
+f. In about what percentage of counties would the proportion of people 65 and older be greater than
+    0.10? Explain, showing your work.
+
+g. According to the actual census data, in 12.6 percent of counties the proportion of residents 65 and
+    older was more than 0.22; in 16.5 percent of counties it was less than 0.14; and in 2.2 percent it was
+    less than 0.10. Compared with the predictions you made earlier, do the actual data support, or fail to
+    support, the use of a normal model for this distribution? Explain.
+
+CENSUS.GOV/SCHOOLS                        MATH | PAGE 5
+
