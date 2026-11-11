@@ -35,8 +35,9 @@ Misreads happen, so step 2 shows the text and lets you fix it. Results on the tw
 - Question types: scan 7 of 8 types exact, photo 6 of 8. The misses are blanks the OCR dropped, which fall back to a plain "Your answer" box, so all 8 stayed answerable.
 - Noise from ruled lines: 3 lines removed on the scan, 4 on the photo, and the page lists what it removed.
 - Pictures: it cannot read them. A question that mentions a diagram gets a visible warning, and a helper can add `[Figure: description]` under it.
+- Real worksheets: I also scored the parser on 8 openly licensed worksheets from the U.S. Census Bureau, the National Weather Service, the National Archives, the UK Standards and Testing Agency and Illustrative Mathematics (sources and licences in `tests/fixtures/real/SOURCES.md`). I used their text layer, so this tests the parser and the cleanup, not the OCR. Before this work 26 of 79 questions got the right kind of field with the right options or parts; after it, 76 of 79. Two sheets were held out while I changed the parser: on those it went from 15 of 21 to 16 of 21. Looking at those misses showed three more layouts, which I then fixed, so they are no longer a blind test. `node tests/score-real.mjs` prints the table.
 
-Limits I know about: English only; the parser expects numbered questions with A/B/C options; handwriting is not read; two samples is a tiny test set and I make no claim about other worksheets; the OCR files are only cached for offline use after the first scan on that device; I have not tested with a real screen reader or with learners.
+Limits I know about: English only; tables to fill in, and checkbox options printed close together, still come out as one plain answer box; handwriting is not read; 8 real sheets plus 2 samples is still a small test set, and a photo adds OCR errors on top of the parser's; the OCR files are only cached for offline use after the first scan on that device; I have not tested with a real screen reader or with learners.
 
 ## Accessibility testing, honestly
 

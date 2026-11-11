@@ -3,6 +3,7 @@
 // when the learner accepts the recognised text without editing it.
 // Usage: node tests/score-real.mjs [--split dev|holdout] [--detail] [--json]
 import { readFileSync } from 'node:fs';
+import { pathToFileURL } from 'node:url';
 import { cleanOcr } from '../js/clean.js';
 import { parseWorksheet, questionsOf } from '../js/parse.js';
 
@@ -74,13 +75,19 @@ function summarise(rows, spurious) {
   };
 }
 
-const results = {};
-for (const [id, w] of Object.entries(worksheets)) {
-  if (split && w.split !== split) continue;
-  const text = readFileSync(new URL(id + '.txt', dir), 'utf8');
-  const { rows, spurious } = scoreOne(text, w.questions);
-  results[id] = { split: w.split, ...summarise(rows, spurious), rows, spuriousList: spurious };
+export function scoreAll(only = null) {
+  const out = {};
+  for (const [id, w] of Object.entries(worksheets)) {
+    if (only && w.split !== only) continue;
+    const text = readFileSync(new URL(id + '.txt', dir), 'utf8');
+    const { rows, spurious } = scoreOne(text, w.questions);
+    out[id] = { split: w.split, ...summarise(rows, spurious), rows, spuriousList: spurious };
+  }
+  return out;
 }
+
+const isMain = process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href;
+const results = isMain ? scoreAll(split) : {};
 
 const pct = (a, b) => (b ? `${a}/${b} (${Math.round((100 * a) / b)}%)` : '-');
 function table(ids, label) {
@@ -98,7 +105,9 @@ function table(ids, label) {
   return tot;
 }
 
-if (args.includes('--json')) {
+if (!isMain) {
+  // imported by the unit tests: print nothing
+} else if (args.includes('--json')) {
   console.log(JSON.stringify(Object.fromEntries(Object.entries(results).map(([k, v]) => [k, { ...v, rows: undefined, spuriousList: undefined }])), null, 2));
 } else {
   for (const s of ['dev', 'holdout']) {
