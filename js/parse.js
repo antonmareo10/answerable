@@ -24,6 +24,7 @@ const PICK_ONE = /\b(?:tick|check|circle|choose|select|mark|shade)\s+one\b/i;
 const ROWS = /\b(?:in|for) each (?:row|box|line|sentence)\b|\bdraw (?:a )?lines? to\b|\bmatch (?:each|the)\b/i;
 const MATCHING = /\bdraw (?:a )?lines? to\b|\bmatch (?:each|the)\b/i;
 const SUBQ_START = /^(what|why|how|which|who|when|where|explain|describe|write|list|find|show|use|compare|calculate|give|draw|fill|complete|estimate|identify|predict|label|choose|decide|according)\b/i;
+const TASK = /^(write|explain|describe|draw|create|design|make|compare|discuss|summari[sz]e|list|plan|research)\b/i;
 const FOLLOWING_QS = /\b(?:following|these) (?:questions|prompts)\b|\beach of the following\b/i;
 
 // Shared with the OCR cleanup so it knows which lines start something new.
@@ -56,7 +57,7 @@ function splitInline(line) {
 function matchQuestion(line, expectNext) {
   let m = line.match(NUMBERED);
   // "____ 1. The Sun is a star.": the answer goes in the blank before the number.
-  if (m) return { num: Number(m[1] || m[2] || m[3]), text: (/^____/.test(line) ? '____ ' : '') + (m[4] || '') };
+  if (m) return { num: Number(m[1] || m[2] || m[3]), text: (/^____/.test(line) ? '____ ' : '') + (m[4] || ''), worded: !!m[3] };
   m = line.match(BARE_NUMBER);
   // A bare "3 Tick the..." only counts when it continues the numbering and reads like a sentence.
   if (m && expectNext(Number(m[1])) && m[2].split(/\s+/).length >= 3) return { num: Number(m[1]), text: m[2] };
@@ -97,7 +98,14 @@ function parseLines(lines) {
   let q = null;
   let last = 0;
   const flush = () => { if (q) { section.items.push(finish(q, section)); q = null; } };
-  const closeSection = () => { if (section.heading || section.items.length) ws.sections.push(section); };
+  // A part with no numbered question but a task ("Part 3: ... Write a news article ...") is one long answer.
+  const closeSection = () => {
+    const notes = section.items.filter((i) => i.kind === 'note');
+    if (section.heading && notes.length && !section.items.some((i) => i.num) && TASK.test(notes[0].text)) {
+      section.items = [finish({ num: 1, text: notes.map((n) => n.text).join(' '), options: [], parts: [], items: [], figure: '', mode: null }, section)];
+    }
+    if (section.heading || section.items.length) ws.sections.push(section);
+  };
   const expectNext = (n) => n === last + 1 || (n === 1 && last === 0);
 
   for (const line of lines) {
@@ -110,9 +118,13 @@ function parseLines(lines) {
       const rest = flat(m[3]);
       section = { heading: `${m[1][0].toUpperCase()}${m[1].slice(1).toLowerCase()} ${m[2].toUpperCase()}${rest ? ': ' + rest : ''}`, items: [] };
       last = 0;
+    } else if (q && q.worded && (m = line.match(/^(\d{1,2})[.)]\s+(.*)$/)) && Number(m[1]) === q.sub + 1) {
+      // "Problem 2" followed by "1." and "2.": numbered sub-parts of that problem.
+      q.sub += 1;
+      q.items.push({ letter: m[1], text: flat(m[2]), marked: true });
     } else if ((qm = matchQuestion(line, expectNext))) {
       flush();
-      q = { num: qm.num, text: '', options: [], parts: [], items: [], figure: '', mode: null };
+      q = { num: qm.num, text: '', options: [], parts: [], items: [], figure: '', mode: null, worded: qm.worded, sub: 0 };
       last = qm.num;
       addText(q, qm.text);
     } else if (q && (m = line.match(ITEM))) {
@@ -178,6 +190,7 @@ function addLine(q, line) {
     q.items.push({ letter: '', text: matching ? cells[0] : text, marked: false, rest: matching ? cells.slice(1) : [] });
     return;
   }
+  if (/____/.test(text)) { q.text += ' ' + text; return; } // a sentence to complete, not an option
   for (const c of cells.length > 1 ? cells : [text]) q.items.push({ letter: '', text: c, marked: false });
 }
 
