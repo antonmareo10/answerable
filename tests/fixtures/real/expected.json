@@ -27,8 +27,7 @@
         { "q": "Approximately how many counties have populations", "type": "short" },
         { "q": "Knowing that Item 1 represents a normal distribution", "type": "long" },
         { "q": "Examine the following hypothetical data distribution", "type": "multi", "parts": 2 },
-        { "q": "Use Item 1, where the mean proportion", "type": "multi", "parts": 7 },
-        { "q": "Item 2: Percentage of Family Households shows", "type": "multi", "parts": 3 }
+        { "q": "Use Item 1, where the mean proportion", "type": "multi", "parts": 7 }
       ]
     },
     "census-place-of-my-state": {
