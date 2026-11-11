@@ -17,10 +17,8 @@ cups of white paint cups of red paint
 2. What is the constant of proportionality?
 Problem 3
 A map of a rectangular park has a length of 4 inches and a width of 6 inches. It uses a scale of 1 inch for every 30 miles.
-1.
-What is the actual area of the park? Show how you know.
-2.
-The map needs to be reproduced at a different scale so that it has an area of 6 square inches and can fit in a brochure. At what scale should the map be reproduced so that it fits on the brochure? Show your reasoning.
+1. What is the actual area of the park? Show how you know.
+2. The map needs to be reproduced at a different scale so that it has an area of 6 square inches and can fit in a brochure. At what scale should the map be reproduced so that it fits on the brochure? Show your reasoning.
 (From Unit 1, Lesson 12.)
 Problem 4
 Noah drew a scaled copy of Polygon P and labeled it Polygon Q.
@@ -28,13 +26,8 @@ If the area of Polygon P is 5 square units, what scale factor did Noah apply to 
 (From Unit 1, Lesson 6.)
 Problem 5
 Select all the ratios that are equivalent to each other.
-A:
-4:7
-B:
-8:15
-C:
-16:28
-D:
-2:3
-E:
-20:35
+A: 4:7
+B: 8:15
+C: 16:28
+D: 2:3
+E: 20:35
