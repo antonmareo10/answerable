@@ -22,46 +22,51 @@ function textField(id, label, { multiline = false, describedBy = '' } = {}) {
   return wrap;
 }
 
+const optLabel = (o) => (o.marked === false ? o.text : `${o.letter}. ${o.text}`);
+const qid = (q) => q.id || `q${q.num}`;
+
+function choiceGroup(q, type, values) {
+  const group = el('div', { class: 'choices' });
+  const used = new Set();
+  values.forEach((v, n) => {
+    let id = `${qid(q)}-${v.value}`;
+    if (used.has(id)) id = `${qid(q)}-o${n + 1}`;
+    used.add(id);
+    group.append(el('div', { class: 'choice' },
+      el('input', { type, id, name: qid(q), value: v.value }), el('label', { for: id }, v.label)));
+  });
+  return group;
+}
+
 function questionEl(q) {
+  const id = qid(q);
   const legend = el('legend', {}, el('span', { class: 'qnum' }, `Question ${q.num}. `), spoken(q.text));
-  const box = el('fieldset', { class: 'question', 'data-kind': q.kind, id: `q${q.num}` }, legend);
+  if (q.kind === 'checkbox') legend.append(el('span', { class: 'small' }, ' (You can choose more than one.)'));
+  const box = el('fieldset', { class: 'question', 'data-kind': q.kind, id }, legend);
 
   if (q.figure) box.append(el('p', { class: 'figure' }, el('strong', {}, 'Picture description: '), q.figure));
   if (q.needsPicture) {
-    box.append(el('p', { class: 'needs-picture', role: 'note', id: `q${q.num}-pic` },
+    box.append(el('p', { class: 'needs-picture', role: 'note', id: `${id}-pic` },
       'This question refers to a picture that was not described. A teacher or helper can add a description in step 2.'));
   }
 
-  const opts = q.needsPicture ? { describedBy: `q${q.num}-pic` } : {};
-  if (q.needsPicture && (q.kind === 'choice' || q.kind === 'truefalse')) box.setAttribute('aria-describedby', `q${q.num}-pic`);
+  const opts = q.needsPicture ? { describedBy: `${id}-pic` } : {};
+  if (q.needsPicture && ['choice', 'checkbox', 'truefalse'].includes(q.kind)) box.setAttribute('aria-describedby', `${id}-pic`);
 
-  if (q.kind === 'choice') {
-    const group = el('div', { class: 'choices' });
-    for (const o of q.options) {
-      const id = `q${q.num}-${o.letter}`;
-      group.append(el('div', { class: 'choice' },
-        el('input', { type: 'radio', id, name: `q${q.num}`, value: o.letter }),
-        el('label', { for: id }, `${o.letter}. ${o.text}`)));
-    }
-    box.append(group);
+  if (q.kind === 'choice' || q.kind === 'checkbox') {
+    box.append(choiceGroup(q, q.kind === 'checkbox' ? 'checkbox' : 'radio', q.options.map((o) => ({ value: o.letter, label: optLabel(o) }))));
   } else if (q.kind === 'truefalse') {
-    const group = el('div', { class: 'choices' });
-    for (const v of ['True', 'False']) {
-      const id = `q${q.num}-${v}`;
-      group.append(el('div', { class: 'choice' },
-        el('input', { type: 'radio', id, name: `q${q.num}`, value: v }), el('label', { for: id }, v)));
-    }
-    box.append(group);
+    box.append(choiceGroup(q, 'radio', ['True', 'False'].map((v) => ({ value: v, label: v }))));
   } else if (q.kind === 'multi') {
-    q.parts.forEach((p, i) => box.append(textField(`q${q.num}-p${i + 1}`, `${p}`, opts)));
+    q.parts.forEach((p, i) => box.append(textField(`${id}-p${i + 1}`, spoken(p), opts)));
   } else if (q.kind === 'blank') {
     for (let i = 0; i < Math.max(1, q.blanks); i++) {
-      box.append(textField(`q${q.num}-b${i + 1}`, q.blanks > 1 ? `Blank ${i + 1}` : 'Your answer (the blank)', opts));
+      box.append(textField(`${id}-b${i + 1}`, q.blanks > 1 ? `Blank ${i + 1}` : 'Your answer (the blank)', opts));
     }
   } else if (q.kind === 'long') {
-    box.append(textField(`q${q.num}-a`, 'Your answer', { multiline: true, ...opts }));
+    box.append(textField(`${id}-a`, 'Your answer', { multiline: true, ...opts }));
   } else {
-    box.append(textField(`q${q.num}-a`, 'Your answer', opts));
+    box.append(textField(`${id}-a`, 'Your answer', opts));
   }
   return box;
 }
@@ -95,7 +100,7 @@ export function renderWorksheet(ws, target) {
 
 export function collectAnswers(ws, form) {
   const val = (id) => (form.querySelector('#' + CSS.escape(id))?.value || '').trim();
-  const lines = [ws.title];
+  const lines = [ws.title || 'Worksheet'];
   const name = val('ws-name');
   const date = val('ws-date');
   if (name) lines.push(`Name: ${name}`);
@@ -103,15 +108,18 @@ export function collectAnswers(ws, form) {
   lines.push('');
   for (const q of questionsOf(ws)) {
     let a;
-    if (q.kind === 'choice' || q.kind === 'truefalse') {
-      const c = form.querySelector(`input[name="q${q.num}"]:checked`);
-      a = c ? (q.kind === 'choice' ? `${c.value}. ${q.options.find((o) => o.letter === c.value)?.text}` : c.value) : '';
+    const id = qid(q);
+    if (q.kind === 'choice' || q.kind === 'checkbox') {
+      const picked = [...form.querySelectorAll(`input[name="${CSS.escape(id)}"]:checked`)];
+      a = picked.map((c) => { const o = q.options.find((x) => x.letter === c.value); return o ? optLabel(o) : c.value; }).join('; ');
+    } else if (q.kind === 'truefalse') {
+      a = form.querySelector(`input[name="${CSS.escape(id)}"]:checked`)?.value || '';
     } else if (q.kind === 'multi') {
-      a = q.parts.map((p, i) => `${p}: ${val(`q${q.num}-p${i + 1}`) || '(no answer)'}`).join('; ');
+      a = q.parts.map((p, i) => `${spoken(p)}: ${val(`${id}-p${i + 1}`) || '(no answer)'}`).join('; ');
     } else if (q.kind === 'blank') {
-      a = Array.from({ length: Math.max(1, q.blanks) }, (_, i) => val(`q${q.num}-b${i + 1}`)).join(' / ').replace(/^( \/ )+$/, '');
+      a = Array.from({ length: Math.max(1, q.blanks) }, (_, i) => val(`${id}-b${i + 1}`)).join(' / ').replace(/^( \/ )+$/, '');
     } else {
-      a = val(`q${q.num}-a`);
+      a = val(`${id}-a`);
     }
     lines.push(`${q.num}. ${spoken(q.text)}`);
     lines.push(`   Answer: ${a || '(no answer)'}`);
