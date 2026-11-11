@@ -125,3 +125,9 @@ test('real worksheets: every question keeps a usable answer control', async () =
   assert.ok(total.full >= 76, `fully right ${total.full} of 79`);
   assert.equal(total.extra, 0);
 });
+
+test('bullets that list what to include stay in the question and keep the answer box', () => {
+  const [q] = parse('T\n1. Write about your weekend. Include:\n• the place\n• the food');
+  assert.equal(q.kind, 'long');
+  assert.match(q.text, /the place; the food$/);
+});

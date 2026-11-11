@@ -55,16 +55,17 @@ const opensOn = (l) => QUESTION_START.test(l) && !/(?:[.?!:]|____)$/.test(l);
 export function cleanOcr(raw) {
   const removed = [];
   const kept = [];
+  const listed = new Set(); // lines kept as unmarked options
   let listing = false; // after "Tick one", "match each" and the like, short plain words are the options
   for (const line of String(raw).replace(/\r/g, '').split('\n')) {
     if (!line.trim()) continue;
     const l = tidyLine(line);
     if (!l) continue;
-    if (QUESTION_START.test(l) || PART_START.test(l)) listing = false;
+    if (QUESTION_START.test(l) || PART_START.test(l) || ITEM_START.test(l)) listing = false;
     if (LIST_CUE.test(l)) listing = true;
     // "____." finishing a question that wrapped is part of it, not a ruled answer line.
     if (BLANKS_ONLY.test(l) && kept.length && opensOn(kept[kept.length - 1])) kept.push(l);
-    else if (listing && !isFurniture(l) && /^[A-Za-z][A-Za-z'’ \t-]*[.!?]?$/.test(l)) kept.push(l);
+    else if (listing && !isFurniture(l) && /^[A-Za-z][A-Za-z'’ \t-]*[.!?]?$/.test(l)) { kept.push(l); listed.add(kept.length - 1); }
     else if (looksLikeNoise(l)) removed.push(l);
     else kept.push(l);
   }
@@ -73,7 +74,7 @@ export function cleanOcr(raw) {
   const counts = new Map();
   for (const l of kept) counts.set(key(l), (counts.get(key(l)) || 0) + 1);
   const unique = kept.filter((l, i) => {
-    const repeated = i > 0 && counts.get(key(l)) > 1 && !isStructural(l) && /^[^a-z]/.test(l) && !/[.?!:]$/.test(l) && l.split(/\s+/).length >= 3;
+    const repeated = i > 0 && !listed.has(i) && counts.get(key(l)) > 1 && !isStructural(l) && /^[^a-z]/.test(l) && !/[.?!:]$/.test(l) && l.split(/\s+/).length >= 3;
     if (repeated) removed.push(l);
     return !repeated;
   });

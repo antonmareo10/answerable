@@ -25,6 +25,7 @@ const ROWS = /\b(?:in|for) each (?:row|box|line|sentence)\b|\bdraw (?:a )?lines?
 const MATCHING = /\bdraw (?:a )?lines? to\b|\bmatch (?:each|the)\b/i;
 const SUBQ_START = /^(what|why|how|which|who|when|where|explain|describe|write|list|find|show|use|compare|calculate|give|draw|fill|complete|estimate|identify|predict|label|choose|decide|according)\b/i;
 const TASK = /^(write|explain|describe|draw|create|design|make|compare|discuss|summari[sz]e|list|plan|research)\b/i;
+const ASKS_TO_PICK = /\?\s*$|\b(?:which|choose|circle|select|pick|tick|underline)\b/i;
 const FOLLOWING_QS = /\b(?:following|these) (?:questions|prompts)\b|\beach of the following\b/i;
 
 // Shared with the OCR cleanup so it knows which lines start something new.
@@ -216,6 +217,8 @@ function finish(q, section) {
     const right = items.flatMap((i) => i.rest || []);
     const choices = right.length ? right : (q.header || []).slice(1);
     if (choices.length) q.text += ` Choices: ${[...new Set(choices)].join(', ')}.`;
+  } else if (items.length >= 2 && !isTF && !q.mode && items.every((i) => !i.marked) && !ASKS_TO_PICK.test(q.text) && !looksLikeSubparts(q, items)) {
+    q.text += ' ' + items.map((i) => i.text).join('; '); // bullets that list information, not answers
   } else if (items.length >= 2 && !isTF) {
     if (q.mode === 'many' || q.mode === 'one' || !looksLikeSubparts(q, items)) {
       options = items.map((i, n) => ({ letter: i.marked ? i.letter : String.fromCharCode(65 + n), text: i.text, marked: i.marked }));
