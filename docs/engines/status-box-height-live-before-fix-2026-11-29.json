@@ -1,0 +1,33 @@
+{
+  "date": "2026-11-29T11:44:03.783Z",
+  "base": "https://answerable-accessed.vercel.app/",
+  "engine": "chromium 145.0.7632.6",
+  "viewports": [
+    {
+      "viewport": "320x640",
+      "at_start": {
+        "height_px": 52,
+        "position": "sticky",
+        "text": "Ready. Start with step 1."
+      },
+      "after_reading": {
+        "height_px": 133,
+        "position": "sticky",
+        "text": "Worksheet ready: 8 questions, 18 answer controls, 1 thing to check. Step 2 shows the text I found. Please check it."
+      }
+    },
+    {
+      "viewport": "390x844",
+      "at_start": {
+        "height_px": 52,
+        "position": "sticky",
+        "text": "Ready. Start with step 1."
+      },
+      "after_reading": {
+        "height_px": 106,
+        "position": "sticky",
+        "text": "Worksheet ready: 8 questions, 18 answer controls, 1 thing to check. Step 2 shows the text I found. Please check it."
+      }
+    }
+  ]
+}

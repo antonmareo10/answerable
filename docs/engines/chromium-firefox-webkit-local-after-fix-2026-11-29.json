@@ -1,0 +1,249 @@
+{
+  "date": "2026-11-29T11:41:35.142Z",
+  "base": "http://localhost:4197/",
+  "engines": {
+    "chromium": {
+      "ok": true,
+      "version": "145.0.7632.6",
+      "axe_start": [],
+      "read_ms": 1064,
+      "status": "Worksheet ready: 8 questions, 18 answer controls, 1 thing to check. Step 2 shows the text I found. Please check it.",
+      "announcements": [
+        "Reading the sample phone photo. This runs on your device and can take a little while.",
+        "Preparing the text reader. The first time this downloads about 7 MB.",
+        "Reading the sample phone photo: 0 percent.",
+        "Reading the sample phone photo: 25 percent.",
+        "Reading the sample phone photo: 50 percent.",
+        "Worksheet ready: 8 questions, 18 answer controls, 1 thing to check. Step 2 shows the text I found. Please check it."
+      ],
+      "focus_after_reading": "step2-h",
+      "questions": 8,
+      "controls": 18,
+      "unlabelled": 0,
+      "headings": 5,
+      "axe_worksheet": [],
+      "aria": {
+        "named_groups": 8,
+        "textboxes": 8,
+        "radios": 10
+      },
+      "keys_to_answer": 117,
+      "stops": 11,
+      "export_ok": true,
+      "focus_outline": "solid 3px",
+      "covered_stops": [],
+      "backward_walks": 6,
+      "backward_stops_covered": 0,
+      "axe_answered": [],
+      "width_320": {
+        "scrollWidth": 320,
+        "clientWidth": 320,
+        "questions": 8
+      },
+      "axe_320": [],
+      "zoom_400": [
+        {
+          "viewport": "320x256",
+          "sample": "sample-photo",
+          "checks_while_reading": 6,
+          "message_whole_on_screen": 6,
+          "message_partly_on_screen": 6,
+          "focused_button_on_screen": 6,
+          "after_reading": {
+            "message_whole_on_screen": true,
+            "message_partly_on_screen": true,
+            "focus": "step2-h"
+          },
+          "after_update": {
+            "message_whole_on_screen": true,
+            "message_partly_on_screen": true,
+            "focus": "ws-title"
+          },
+          "ok": true
+        },
+        {
+          "viewport": "320x256",
+          "sample": "sample-scan",
+          "checks_while_reading": 7,
+          "message_whole_on_screen": 7,
+          "message_partly_on_screen": 7,
+          "focused_button_on_screen": 7,
+          "after_reading": {
+            "message_whole_on_screen": true,
+            "message_partly_on_screen": true,
+            "focus": "step2-h"
+          },
+          "after_update": {
+            "message_whole_on_screen": true,
+            "message_partly_on_screen": true,
+            "focus": "ws-title"
+          },
+          "ok": true
+        }
+      ],
+      "js_errors": []
+    },
+    "firefox": {
+      "ok": true,
+      "version": "146.0.1",
+      "axe_start": [],
+      "read_ms": 7183,
+      "status": "Worksheet ready: 8 questions, 18 answer controls, 1 thing to check. Step 2 shows the text I found. Please check it.",
+      "announcements": [
+        "Reading the sample phone photo. This runs on your device and can take a little while.",
+        "Preparing the text reader. The first time this downloads about 7 MB.",
+        "Reading the sample phone photo: 0 percent.",
+        "Reading the sample phone photo: 25 percent.",
+        "Reading the sample phone photo: 50 percent.",
+        "Worksheet ready: 8 questions, 18 answer controls, 1 thing to check. Step 2 shows the text I found. Please check it."
+      ],
+      "focus_after_reading": "step2-h",
+      "questions": 8,
+      "controls": 18,
+      "unlabelled": 0,
+      "headings": 5,
+      "axe_worksheet": [],
+      "aria": {
+        "named_groups": 8,
+        "textboxes": 8,
+        "radios": 10
+      },
+      "keys_to_answer": 117,
+      "stops": 11,
+      "export_ok": true,
+      "focus_outline": "solid 3px",
+      "covered_stops": [],
+      "backward_walks": 6,
+      "backward_stops_covered": 0,
+      "axe_answered": [],
+      "width_320": {
+        "scrollWidth": 320,
+        "clientWidth": 320,
+        "questions": 8
+      },
+      "axe_320": [],
+      "zoom_400": [
+        {
+          "viewport": "320x256",
+          "sample": "sample-photo",
+          "checks_while_reading": 44,
+          "message_whole_on_screen": 44,
+          "message_partly_on_screen": 44,
+          "focused_button_on_screen": 44,
+          "after_reading": {
+            "message_whole_on_screen": true,
+            "message_partly_on_screen": true,
+            "focus": "step2-h"
+          },
+          "after_update": {
+            "message_whole_on_screen": true,
+            "message_partly_on_screen": true,
+            "focus": "ws-title"
+          },
+          "ok": true
+        },
+        {
+          "viewport": "320x256",
+          "sample": "sample-scan",
+          "checks_while_reading": 50,
+          "message_whole_on_screen": 50,
+          "message_partly_on_screen": 50,
+          "focused_button_on_screen": 50,
+          "after_reading": {
+            "message_whole_on_screen": true,
+            "message_partly_on_screen": true,
+            "focus": "step2-h"
+          },
+          "after_update": {
+            "message_whole_on_screen": true,
+            "message_partly_on_screen": true,
+            "focus": "ws-title"
+          },
+          "ok": true
+        }
+      ],
+      "js_errors": []
+    },
+    "webkit": {
+      "ok": true,
+      "version": "26.0",
+      "axe_start": [],
+      "read_ms": 1752,
+      "status": "Worksheet ready: 8 questions, 18 answer controls, 1 thing to check. Step 2 shows the text I found. Please check it.",
+      "announcements": [
+        "Reading the sample phone photo. This runs on your device and can take a little while.",
+        "Preparing the text reader. The first time this downloads about 7 MB.",
+        "Reading the sample phone photo: 0 percent.",
+        "Reading the sample phone photo: 25 percent.",
+        "Reading the sample phone photo: 50 percent.",
+        "Worksheet ready: 8 questions, 18 answer controls, 1 thing to check. Step 2 shows the text I found. Please check it."
+      ],
+      "focus_after_reading": "step2-h",
+      "questions": 8,
+      "controls": 18,
+      "unlabelled": 0,
+      "headings": 5,
+      "axe_worksheet": [],
+      "aria": {
+        "named_groups": 8,
+        "textboxes": 8,
+        "radios": 10
+      },
+      "keys_to_answer": 117,
+      "stops": 11,
+      "export_ok": true,
+      "focus_outline": "solid 3px",
+      "covered_stops": [],
+      "backward_walks": 6,
+      "backward_stops_covered": 0,
+      "axe_answered": [],
+      "width_320": {
+        "scrollWidth": 320,
+        "clientWidth": 320,
+        "questions": 8
+      },
+      "axe_320": [],
+      "zoom_400": [
+        {
+          "viewport": "320x256",
+          "sample": "sample-photo",
+          "checks_while_reading": 10,
+          "message_whole_on_screen": 10,
+          "message_partly_on_screen": 10,
+          "focused_button_on_screen": 10,
+          "after_reading": {
+            "message_whole_on_screen": true,
+            "message_partly_on_screen": true,
+            "focus": "step2-h"
+          },
+          "after_update": {
+            "message_whole_on_screen": true,
+            "message_partly_on_screen": true,
+            "focus": "ws-title"
+          },
+          "ok": true
+        },
+        {
+          "viewport": "320x256",
+          "sample": "sample-scan",
+          "checks_while_reading": 12,
+          "message_whole_on_screen": 12,
+          "message_partly_on_screen": 12,
+          "focused_button_on_screen": 12,
+          "after_reading": {
+            "message_whole_on_screen": true,
+            "message_partly_on_screen": true,
+            "focus": "step2-h"
+          },
+          "after_update": {
+            "message_whole_on_screen": true,
+            "message_partly_on_screen": true,
+            "focus": "ws-title"
+          },
+          "ok": true
+        }
+      ],
+      "js_errors": []
+    }
+  }
+}
