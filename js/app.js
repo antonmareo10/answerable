@@ -4,25 +4,18 @@ import { renderWorksheet, collectAnswers } from './render.js';
 
 const $ = (id) => document.getElementById(id);
 const status = $('status');
-// The status box sticks to the top of the screen. Its height goes into --status-h, which the page's
-// scroll-padding uses so the box never covers the control that has keyboard focus (WCAG 2.2, 2.4.11).
-const syncStatusHeight = () => document.documentElement.style.setProperty('--status-h', `${status.offsetHeight}px`);
-if ('ResizeObserver' in window) new ResizeObserver(syncStatusHeight).observe(status);
-syncStatusHeight();
-// Fallback for keyboard focus moves the browser does not scroll for (a tall box already half on screen).
-let byPointer = false;
-document.addEventListener('pointerdown', () => { byPointer = true; }, true);
-document.addEventListener('keydown', () => { byPointer = false; }, true);
-document.addEventListener('focusin', (e) => {
-  const t = e.target;
-  if (byPointer || !(t instanceof HTMLElement) || !(status.compareDocumentPosition(t) & Node.DOCUMENT_POSITION_FOLLOWING)) return;
-  const gap = t.getBoundingClientRect().top - (status.getBoundingClientRect().bottom + 8);
-  if (gap < 0) window.scrollBy(0, gap);
-});
+// The status box used to stick to the top of the screen. It could cover part of the control that has keyboard
+// focus (Firefox, quick Shift+Tab) and it took up to a fifth of a 320 px screen, so it now scrolls with the page.
+// Screen readers still get every message: it is a polite live region.
+// Because the box can now be off screen, the same words are also shown next to where the person is working:
+// under the control that started the reading, then under the step 2 heading, and just above the worksheet. Those two copies are
+// aria-hidden, so a screen reader hears each message once, from the live region.
+const echoLoad = $('echo-load');
+const echoSheet = $('echo-sheet');
 let ws = null;
 let imageUrl = null;
 
-function say(msg) { status.textContent = msg; }
+function say(msg) { status.textContent = msg; echoLoad.textContent = msg; echoSheet.textContent = msg; }
 
 function download(name, text) {
   const url = URL.createObjectURL(new Blob([text], { type: 'text/plain;charset=utf-8' }));
@@ -49,7 +42,12 @@ function build({ focus = true } = {}) {
   $('step3').hidden = false;
   $('actions').hidden = !nq;
   say(`Worksheet ready: ${nq} questions, ${nc} answer controls${ws.warnings.length ? `, ${ws.warnings.length} thing${ws.warnings.length > 1 ? 's' : ''} to check` : ''}.`);
-  if (focus) (!nq && ws.warnings.length ? $('warn-h') : $('ws-title')).focus();
+  const noQuestions = !nq && ws.warnings.length;
+  (noQuestions ? w.parentElement : $('worksheet')).before(echoSheet);
+  if (focus) {
+    (noQuestions ? $('warn-h') : $('ws-title')).focus();
+    echoSheet.scrollIntoView({ block: 'nearest' });
+  }
 }
 
 function showRemoved(removed) {
@@ -64,8 +62,10 @@ function showRemoved(removed) {
   $('removed-count').textContent = String(removed.length);
 }
 
-async function fromImage(blob, label) {
-  say(`Reading ${label}. This runs on your device and can take a little while.`);
+async function fromImage(blob, label, after) {
+  after.after(echoLoad);
+  const tell = (msg) => { say(msg); echoLoad.scrollIntoView({ block: 'nearest' }); };
+  tell(`Reading ${label}. This runs on your device and can take a little while.`);
   $('step2').hidden = false;
   if (imageUrl) URL.revokeObjectURL(imageUrl);
   imageUrl = URL.createObjectURL(blob);
@@ -81,32 +81,34 @@ async function fromImage(blob, label) {
     const { text, confidence } = await recognize(blob, (m) => {
       if (m.status === 'recognizing text') {
         const quarter = Math.floor(m.progress * 4);
-        if (quarter > lastQuarter && quarter < 4) { lastQuarter = quarter; say(`Reading ${label}: ${quarter * 25} percent.`); }
-      } else if (m.status && !prepared) { prepared = true; say('Preparing the text reader. The first time this downloads about 7 MB.'); }
+        if (quarter > lastQuarter && quarter < 4) { lastQuarter = quarter; tell(`Reading ${label}: ${quarter * 25} percent.`); }
+      } else if (m.status && !prepared) { prepared = true; tell('Preparing the text reader. The first time this downloads about 7 MB.'); }
     });
     const cleaned = cleanOcr(text);
     $('text').value = cleaned.text;
     showRemoved(cleaned.removed);
     $('ocr-note').textContent = `Reading took ${((performance.now() - t0) / 1000).toFixed(1)} seconds. The reader's own confidence score was ${confidence} out of 100. Check the text below before you trust it.`;
     build({ focus: false });
+    $('step2-h').after(echoLoad);
     $('step2-h').focus();
     say(`${$('status').textContent} Step 2 shows the text I found. Please check it.`);
+    echoLoad.scrollIntoView({ block: 'nearest' });
   } catch (err) {
     say(`I could not read that image (${err.message}). You can still type or paste the worksheet text in step 2.`);
   }
 }
 
-async function useSample(file, label) {
+async function useSample(file, label, button) {
   const blob = await (await fetch(`samples/${file}`)).blob();
-  fromImage(blob, label);
+  fromImage(blob, label, button);
 }
 
 $('file').addEventListener('change', (e) => {
   const f = e.target.files[0];
-  if (f) fromImage(f, f.name);
+  if (f) fromImage(f, f.name, e.target.parentElement);
 });
-$('sample-scan').addEventListener('click', () => useSample('water-cycle-scan.jpg', 'the sample scan'));
-$('sample-photo').addEventListener('click', () => useSample('water-cycle-photo.jpg', 'the sample phone photo'));
+$('sample-scan').addEventListener('click', (e) => useSample('water-cycle-scan.jpg', 'the sample scan', e.currentTarget));
+$('sample-photo').addEventListener('click', (e) => useSample('water-cycle-photo.jpg', 'the sample phone photo', e.currentTarget));
 $('type-own').addEventListener('click', () => { $('step2').hidden = false; $('text').focus(); });
 $('build').addEventListener('click', () => build());
 $('dl-answers').addEventListener('click', () => download('my-answers.txt', collectAnswers(ws, $('worksheet'))));

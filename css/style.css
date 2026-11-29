@@ -12,7 +12,7 @@
   }
 }
 * { box-sizing: border-box; }
-html { font-size: 112.5%; scroll-padding-top: calc(var(--status-h, 3.5rem) + 1rem); }
+html { font-size: 112.5%; }
 body {
   margin: 0 auto; max-width: 46rem; padding: 1rem; background: var(--bg); color: var(--fg);
   font-family: "Atkinson Hyperlegible", Verdana, system-ui, sans-serif; line-height: 1.6;
@@ -45,7 +45,10 @@ h4 { font-size: 1.1rem; margin: 1.2rem 0 0.4rem; }
 a { color: var(--accent); }
 .skip { position: absolute; left: -999px; top: 0; background: var(--accent); color: var(--accent-fg); padding: 0.6rem 1rem; z-index: 10; }
 .skip:focus { left: 0; }
-.status { background: var(--card); border: 2px solid var(--line); border-radius: 6px; padding: 0.6rem 0.8rem; position: sticky; top: 0.25rem; z-index: 5; }
+.status { background: var(--card); border: 2px solid var(--line); border-radius: 6px; padding: 0.6rem 0.8rem; }
+.echo { margin: 0.6rem 0 0; padding-left: 0.6rem; border-left: 4px solid var(--accent); font-weight: 700; }
+.echo:empty { display: none; }
+.row > .echo { flex: 1 0 100%; margin: 0; }
 .step { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 1rem; margin: 1rem 0; }
 .field { margin: 0.75rem 0; }
 label { display: block; font-weight: 700; margin-bottom: 0.25rem; }
@@ -96,7 +99,7 @@ footer { margin: 2rem 0 1rem; color: var(--muted); font-size: 0.9rem; }
 }
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; scroll-behavior: auto !important; } }
 @media print {
-  .status, .skip, #step1-h, header, footer, .row, #step2 { display: none !important; }
+  .status, .echo, .skip, #step1-h, header, footer, .row, #step2 { display: none !important; }
   .step { border: 0; padding: 0; }
   body { background: #fff; color: #000; }
 }

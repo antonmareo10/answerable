@@ -5,6 +5,7 @@ import { chromium } from 'playwright-core';
 import { spawn } from 'node:child_process';
 import { mkdirSync, writeFileSync, readFileSync, statSync } from 'node:fs';
 import assert from 'node:assert/strict';
+import { zoomProbe } from './zoom-probe.mjs';
 
 const PORT = '4198';
 const BASE = `http://localhost:${PORT}/`;
@@ -136,7 +137,7 @@ try {
   // Focus visibility: outline on a focused control is not "none"
   results.keyboard.focus_outline = await kb.evaluate(() => { document.getElementById('dl-answers').focus(); const s = getComputedStyle(document.activeElement); return `${s.outlineStyle} ${s.outlineWidth}`; });
 
-  // Focus not obscured (WCAG 2.2, 2.4.11): walking back with Shift+Tab, the sticky status box must not
+  // Focus not obscured (WCAG 2.2, 2.4.11): walking back with Shift+Tab, the status box must not
   // cover any part of the focused control. Before the fix it hid the question 1 answer box almost entirely.
   let covered = 0;
   for (let i = 0; i < 20; i++) {
@@ -150,7 +151,7 @@ try {
     });
   }
   results.keyboard.backward_stops_covered_by_status = covered;
-  assert.equal(covered, 0, 'sticky status box covers a focused control');
+  assert.equal(covered, 0, 'status box covers a focused control');
 
   // ---- 320px, no horizontal scroll
   const small = await browser.newContext({ viewport: { width: 320, height: 640 }, serviceWorkers: 'block' });
@@ -164,6 +165,14 @@ try {
   await sp.screenshot({ path: 'docs/screenshots/06-worksheet-320.png', fullPage: true });
   await axe(sp, 'scan result, 320px');
   await small.close();
+
+  // ---- 400 % zoom (320 x 256 px): the progress and the result are on screen, not only in the status box
+  results.zoom_400 = [];
+  for (const sample of ['sample-photo', 'sample-scan']) {
+    const z = await zoomProbe(browser, BASE, { width: 320, height: 256, sample, contextOptions: { serviceWorkers: 'block' } });
+    results.zoom_400.push(z);
+    assert.ok(z.ok, 'message off screen at 320 x 256: ' + JSON.stringify(z));
+  }
 
   // ---- Reduced motion: no animations or transitions declared
   results.reduced_motion = await page.evaluate(() => [...document.querySelectorAll('*')].filter((e) => { const s = getComputedStyle(e); return (s.animationName !== 'none') || parseFloat(s.transitionDuration) > 0; }).length);

@@ -1,0 +1,538 @@
+# NVDA 2026.3 IO log, filtered: only entries while NVDA's foreground window was the test Edge window
+# (entries for other windows on the same desktop were removed; nothing else was edited)
+INFO - __main__ (04:10:44.590) - MainThread (31328):
+Starting NVDA version 2026.3 AMD64
+INFO - core.main (04:10:44.611) - MainThread (31328):
+Config dir: C:\Users\anton\data\accessed\nvda\config
+INFO - config.ConfigManager._loadConfig (04:10:44.615) - MainThread (31328):
+Loading config: C:\Users\anton\data\accessed\nvda\config\nvda.ini
+DEBUGWARNING - Python warning (04:10:45.023) - MainThread (31328):
+hwIo\ble\_io.pyc:21: DeprecationWarning: importing WinRTClientArgs from bleak.backends.winrt.client is deprecated, use bleak.args.winrt instead
+INFO - core.main (04:10:45.389) - MainThread (31328):
+Windows version: Windows 11 26H2 (10.0.26300.9711) workstation AMD64
+INFO - core.main (04:10:46.048) - MainThread (31328):
+NVDA initialized
+IO - speech.speech.speak (04:10:53.005) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'Answerable - Personal - Microsoft\u200b Edge', 'window', CancellableSpeech (still valid)]
+IO - speech.speech.speak (04:10:53.006) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'Answerable', CancellableSpeech (still valid)]
+IO - speech.speech.speak (04:10:53.016) - MainThread (31328):
+Speaking [CallbackCommand(name=say-all:lineReached), LangChangeCommand ('en'), 'same page', 'link', 'Inglés (not supported)', 'Skip to the main content', CallbackCommand(name=say-all:lineReached)]
+IO - speech.speech.speak (04:10:53.018) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'banner landmark', 'heading', 'level 1', 'Answerable', CallbackCommand(name=say-all:lineReached)]
+IO - speech.speech.speak (04:10:53.019) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'A worksheet photo becomes a form you can answer with a screen reader and the keyboard.']
+IO - inputCore.InputManager.executeGesture (04:11:03.676) - winInputHook (24484):
+Input: kb(desktop):control+home
+IO - speech.speech.speak (04:11:03.682) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'same page', 'link', 'Skip to the main content']
+IO - inputCore.InputManager.executeGesture (04:11:04.723) - winInputHook (24484):
+Input: kb(desktop):h
+IO - speech.speech.speak (04:11:04.729) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'banner landmark', 'Answerable', 'heading', 'level 1']
+IO - inputCore.InputManager.executeGesture (04:11:05.683) - winInputHook (24484):
+Input: kb(desktop):h
+IO - speech.speech.speak (04:11:05.685) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'What a screen reader finds', 'region', 'What a screen reader finds', 'heading', 'level 2']
+IO - inputCore.InputManager.executeGesture (04:11:06.650) - winInputHook (24484):
+Input: kb(desktop):h
+IO - speech.speech.speak (04:11:06.651) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'main landmark', 'Step 1. Load the worksheet', 'region', 'Step 1. Load the worksheet', 'heading', 'level 2']
+IO - inputCore.InputManager.executeGesture (04:11:07.620) - winInputHook (24484):
+Input: kb(desktop):h
+IO - speech.speech.speak (04:11:07.622) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'no next heading']
+IO - inputCore.InputManager.executeGesture (04:11:08.604) - winInputHook (24484):
+Input: kb(desktop):h
+IO - speech.speech.speak (04:11:08.606) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'no next heading']
+IO - inputCore.InputManager.executeGesture (04:11:09.646) - winInputHook (24484):
+Input: kb(desktop):control+home
+IO - speech.speech.speak (04:11:09.651) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'out of region', 'same page', 'link', 'Skip to the main content']
+IO - inputCore.InputManager.executeGesture (04:11:10.662) - winInputHook (24484):
+Input: kb(desktop):d
+IO - speech.speech.speak (04:11:10.663) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'banner landmark', 'Answerable', 'heading', 'level 1']
+IO - inputCore.InputManager.executeGesture (04:11:11.638) - winInputHook (24484):
+Input: kb(desktop):d
+IO - speech.speech.speak (04:11:11.640) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'What a screen reader finds', 'region', 'What a screen reader finds', 'heading', 'level 2']
+IO - inputCore.InputManager.executeGesture (04:11:12.602) - winInputHook (24484):
+Input: kb(desktop):d
+IO - speech.speech.speak (04:11:12.605) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'main landmark', 'Ready. Start with step 1.']
+IO - inputCore.InputManager.executeGesture (04:11:13.573) - winInputHook (24484):
+Input: kb(desktop):d
+IO - speech.speech.speak (04:11:13.580) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'Step 1. Load the worksheet', 'region', 'Step 1. Load the worksheet', 'heading', 'level 2']
+IO - inputCore.InputManager.executeGesture (04:11:14.534) - winInputHook (24484):
+Input: kb(desktop):d
+IO - speech.speech.speak (04:11:14.538) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'content info landmark', 'Made by Antonio González Fernández for AccessED Hacks. The two sample worksheets are synthetic. ']
+IO - inputCore.InputManager.executeGesture (04:11:15.520) - winInputHook (24484):
+Input: kb(desktop):d
+IO - speech.speech.speak (04:11:15.521) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'no next landmark']
+IO - inputCore.InputManager.executeGesture (04:11:16.561) - winInputHook (24484):
+Input: kb(desktop):control+home
+IO - speech.speech.speak (04:11:16.565) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'same page', 'link', 'Skip to the main content']
+IO - inputCore.InputManager.executeGesture (04:11:17.589) - winInputHook (24484):
+Input: kb(desktop):tab
+IO - speech.speech.speak (04:11:17.655) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'main landmark', 'Step 1. Load the worksheet', 'region', 'Choose a photo or scan of the worksheet (JPG or PNG): No file chosen', 'button']
+IO - inputCore.InputManager.executeGesture (04:11:18.569) - winInputHook (24484):
+Input: kb(desktop):tab
+IO - speech.speech.speak (04:11:18.617) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'Try the sample scan', 'button']
+IO - inputCore.InputManager.executeGesture (04:11:19.552) - winInputHook (24484):
+Input: kb(desktop):tab
+IO - speech.speech.speak (04:11:19.605) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'Try the sample phone photo', 'button']
+IO - inputCore.InputManager.executeGesture (04:11:20.518) - winInputHook (24484):
+Input: kb(desktop):enter
+IO - speech.speech.speak (04:11:20.736) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'Preparing the text reader. The first time this downloads about 7 MB. ']
+IO - speech.speech.speak (04:11:20.978) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'Reading the sample phone photo: 0 percent. ']
+IO - speech.speech.speak (04:11:21.219) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'Reading the sample phone photo: 25 percent. ']
+IO - speech.speech.speak (04:11:21.318) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'Reading the sample phone photo: 50 percent. ']
+IO - speech.speech.speak (04:11:21.479) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'Worksheet ready: 8 questions, 18 answer controls, 1 thing to check. Step 2 shows the text I found. Please check it. ']
+IO - speech.speech.speak (04:11:21.501) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'Step 2. Check the text', 'region', 'Step 2. Check the text', 'heading', 'level 2']
+IO - inputCore.InputManager.executeGesture (04:12:11.591) - winInputHook (24484):
+Input: kb(desktop):NVDA+tab
+IO - speech.speech.speak (04:12:11.601) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'Step 2. Check the text', 'heading', 'focused', 'level 2']
+IO - inputCore.InputManager.executeGesture (04:12:12.605) - winInputHook (24484):
+Input: kb(desktop):tab
+IO - speech.speech.speak (04:12:12.661) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'Worksheet text (you can edit it)', 'edit', 'multi line', "Reading took 0.9 seconds. The reader's own confidence score was 90 out of 100. Check the text below before you trust it. Fix anything that was misread. Each question starts with a number and a full stop. Options start with A, B, C. Write ____ for a blank. If a question refers to a picture, add a line under it like [Figure: what the picture shows].", CancellableSpeech (still valid), 'Arrow 2:']
+IO - speech.speech.speak (04:12:12.667) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'Focus mode']
+IO - inputCore.InputManager.executeGesture (04:12:15.104) - winInputHook (24484):
+Input: kb(desktop):tab
+IO - speech.speech.speak (04:12:15.165) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'Update the worksheet', 'button']
+IO - speech.speech.speak (04:12:15.167) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'Browse mode']
+IO - inputCore.InputManager.executeGesture (04:12:16.103) - winInputHook (24484):
+Input: kb(desktop):3
+IO - speech.speech.speak (04:12:16.111) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'Step 3. Answer the worksheet', 'region', 'Things to check', 'grouping', 'Things to check', 'heading', 'level 3']
+IO - inputCore.InputManager.executeGesture (04:12:17.075) - winInputHook (24484):
+Input: kb(desktop):3
+IO - speech.speech.speak (04:12:17.078) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'form', 'The Water Cycle', 'heading', 'level 3']
+IO - inputCore.InputManager.executeGesture (04:12:18.050) - winInputHook (24484):
+Input: kb(desktop):tab
+IO - speech.speech.speak (04:12:18.102) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'Step 3. Answer the worksheet', 'region', CancellableSpeech (still valid)]
+IO - speech.speech.speak (04:12:18.103) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'The Water Cycle', 'form landmark', CancellableSpeech (still valid)]
+IO - speech.speech.speak (04:12:18.110) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'Name', 'edit', CancellableSpeech (still valid), 'blank']
+IO - speech.speech.speak (04:12:18.112) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'Focus mode']
+IO - inputCore.InputManager.executeGesture (04:12:19.013) - winInputHook (24484):
+Input: kb(desktop):tab
+IO - speech.speech.speak (04:12:19.051) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'Date', 'edit', CancellableSpeech (still valid), 'blank']
+IO - inputCore.InputManager.executeGesture (04:12:19.981) - winInputHook (24484):
+Input: kb(desktop):tab
+IO - speech.speech.speak (04:12:20.037) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'Part A: Fill in the blanks', 'region', CancellableSpeech (still valid)]
+IO - speech.speech.speak (04:12:20.038) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'Question 1. When the sun heats water in oceans and lakes, the water turns into vapour. This is called', 'grouping', CancellableSpeech (still valid)]
+IO - speech.speech.speak (04:12:20.044) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'Your answer', 'edit', CancellableSpeech (still valid), 'blank']
+IO - inputCore.InputManager.executeGesture (04:12:20.934) - winInputHook (24484):
+Input: kb(desktop):e
+IO - speech.speech.speak (04:12:20.947) - MainThread (31328):
+Speaking [CharacterModeCommand(True), LangChangeCommand ('en'), 'e', EndUtteranceCommand(), CharacterModeCommand(False)]
+IO - inputCore.InputManager.executeGesture (04:12:21.103) - winInputHook (24484):
+Input: kb(desktop):v
+IO - speech.speech.speak (04:12:21.115) - MainThread (31328):
+Speaking [CharacterModeCommand(True), LangChangeCommand ('en'), 'v', EndUtteranceCommand(), CharacterModeCommand(False)]
+IO - inputCore.InputManager.executeGesture (04:12:21.292) - winInputHook (24484):
+Input: kb(desktop):a
+IO - speech.speech.speak (04:12:21.310) - MainThread (31328):
+Speaking [CharacterModeCommand(True), LangChangeCommand ('en'), 'a', EndUtteranceCommand(), CharacterModeCommand(False)]
+IO - inputCore.InputManager.executeGesture (04:12:21.464) - winInputHook (24484):
+Input: kb(desktop):p
+IO - speech.speech.speak (04:12:21.483) - MainThread (31328):
+Speaking [CharacterModeCommand(True), LangChangeCommand ('en'), 'p', EndUtteranceCommand(), CharacterModeCommand(False)]
+IO - inputCore.InputManager.executeGesture (04:12:21.634) - winInputHook (24484):
+Input: kb(desktop):o
+IO - speech.speech.speak (04:12:21.646) - MainThread (31328):
+Speaking [CharacterModeCommand(True), LangChangeCommand ('en'), 'o', EndUtteranceCommand(), CharacterModeCommand(False)]
+IO - inputCore.InputManager.executeGesture (04:12:21.820) - winInputHook (24484):
+Input: kb(desktop):r
+IO - speech.speech.speak (04:12:21.831) - MainThread (31328):
+Speaking [CharacterModeCommand(True), LangChangeCommand ('en'), 'r', EndUtteranceCommand(), CharacterModeCommand(False)]
+IO - inputCore.InputManager.executeGesture (04:12:22.000) - winInputHook (24484):
+Input: kb(desktop):a
+IO - speech.speech.speak (04:12:22.009) - MainThread (31328):
+Speaking [CharacterModeCommand(True), LangChangeCommand ('en'), 'a', EndUtteranceCommand(), CharacterModeCommand(False)]
+IO - inputCore.InputManager.executeGesture (04:12:22.171) - winInputHook (24484):
+Input: kb(desktop):t
+IO - speech.speech.speak (04:12:22.203) - MainThread (31328):
+Speaking [CharacterModeCommand(True), LangChangeCommand ('en'), 't', EndUtteranceCommand(), CharacterModeCommand(False)]
+IO - inputCore.InputManager.executeGesture (04:12:22.357) - winInputHook (24484):
+Input: kb(desktop):i
+IO - speech.speech.speak (04:12:22.361) - MainThread (31328):
+Speaking [CharacterModeCommand(True), LangChangeCommand ('en'), 'i', EndUtteranceCommand(), CharacterModeCommand(False)]
+IO - inputCore.InputManager.executeGesture (04:12:22.529) - winInputHook (24484):
+Input: kb(desktop):o
+IO - speech.speech.speak (04:12:22.542) - MainThread (31328):
+Speaking [CharacterModeCommand(True), LangChangeCommand ('en'), 'o', EndUtteranceCommand(), CharacterModeCommand(False)]
+IO - inputCore.InputManager.executeGesture (04:12:22.717) - winInputHook (24484):
+Input: kb(desktop):n
+IO - speech.speech.speak (04:12:22.733) - MainThread (31328):
+Speaking [CharacterModeCommand(True), LangChangeCommand ('en'), 'n', EndUtteranceCommand(), CharacterModeCommand(False)]
+IO - inputCore.InputManager.executeGesture (04:12:23.802) - winInputHook (24484):
+Input: kb(desktop):tab
+IO - speech.speech.speakTypedCharacters (04:12:23.820) - MainThread (31328):
+typed word: evaporation
+IO - speech.speech.speak (04:12:23.834) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'Question 2. Water vapour cools high in the sky and forms clouds. This is called', 'grouping', CancellableSpeech (still valid)]
+IO - speech.speech.speak (04:12:23.839) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'Your answer', 'edit', CancellableSpeech (still valid), 'blank']
+IO - inputCore.InputManager.executeGesture (04:12:24.777) - winInputHook (24484):
+Input: kb(desktop):c
+IO - speech.speech.speak (04:12:24.804) - MainThread (31328):
+Speaking [CharacterModeCommand(True), LangChangeCommand ('en'), 'c', EndUtteranceCommand(), CharacterModeCommand(False)]
+IO - inputCore.InputManager.executeGesture (04:12:24.960) - winInputHook (24484):
+Input: kb(desktop):o
+IO - speech.speech.speak (04:12:24.976) - MainThread (31328):
+Speaking [CharacterModeCommand(True), LangChangeCommand ('en'), 'o', EndUtteranceCommand(), CharacterModeCommand(False)]
+IO - inputCore.InputManager.executeGesture (04:12:25.165) - winInputHook (24484):
+Input: kb(desktop):n
+IO - speech.speech.speak (04:12:25.193) - MainThread (31328):
+Speaking [CharacterModeCommand(True), LangChangeCommand ('en'), 'n', EndUtteranceCommand(), CharacterModeCommand(False)]
+IO - inputCore.InputManager.executeGesture (04:12:25.364) - winInputHook (24484):
+Input: kb(desktop):d
+IO - speech.speech.speak (04:12:25.398) - MainThread (31328):
+Speaking [CharacterModeCommand(True), LangChangeCommand ('en'), 'd', EndUtteranceCommand(), CharacterModeCommand(False)]
+IO - inputCore.InputManager.executeGesture (04:12:25.551) - winInputHook (24484):
+Input: kb(desktop):e
+IO - speech.speech.speak (04:12:25.584) - MainThread (31328):
+Speaking [CharacterModeCommand(True), LangChangeCommand ('en'), 'e', EndUtteranceCommand(), CharacterModeCommand(False)]
+IO - inputCore.InputManager.executeGesture (04:12:25.742) - winInputHook (24484):
+Input: kb(desktop):n
+IO - speech.speech.speak (04:12:25.752) - MainThread (31328):
+Speaking [CharacterModeCommand(True), LangChangeCommand ('en'), 'n', EndUtteranceCommand(), CharacterModeCommand(False)]
+IO - inputCore.InputManager.executeGesture (04:12:25.926) - winInputHook (24484):
+Input: kb(desktop):s
+IO - speech.speech.speak (04:12:25.960) - MainThread (31328):
+Speaking [CharacterModeCommand(True), LangChangeCommand ('en'), 's', EndUtteranceCommand(), CharacterModeCommand(False)]
+IO - inputCore.InputManager.executeGesture (04:12:26.128) - winInputHook (24484):
+Input: kb(desktop):a
+IO - speech.speech.speak (04:12:26.136) - MainThread (31328):
+Speaking [CharacterModeCommand(True), LangChangeCommand ('en'), 'a', EndUtteranceCommand(), CharacterModeCommand(False)]
+IO - inputCore.InputManager.executeGesture (04:12:26.326) - winInputHook (24484):
+Input: kb(desktop):t
+IO - speech.speech.speak (04:12:26.345) - MainThread (31328):
+Speaking [CharacterModeCommand(True), LangChangeCommand ('en'), 't', EndUtteranceCommand(), CharacterModeCommand(False)]
+IO - inputCore.InputManager.executeGesture (04:12:26.496) - winInputHook (24484):
+Input: kb(desktop):i
+IO - speech.speech.speak (04:12:26.513) - MainThread (31328):
+Speaking [CharacterModeCommand(True), LangChangeCommand ('en'), 'i', EndUtteranceCommand(), CharacterModeCommand(False)]
+IO - inputCore.InputManager.executeGesture (04:12:26.667) - winInputHook (24484):
+Input: kb(desktop):o
+IO - speech.speech.speak (04:12:26.683) - MainThread (31328):
+Speaking [CharacterModeCommand(True), LangChangeCommand ('en'), 'o', EndUtteranceCommand(), CharacterModeCommand(False)]
+IO - inputCore.InputManager.executeGesture (04:12:26.853) - winInputHook (24484):
+Input: kb(desktop):n
+IO - speech.speech.speak (04:12:26.866) - MainThread (31328):
+Speaking [CharacterModeCommand(True), LangChangeCommand ('en'), 'n', EndUtteranceCommand(), CharacterModeCommand(False)]
+IO - inputCore.InputManager.executeGesture (04:12:27.951) - winInputHook (24484):
+Input: kb(desktop):tab
+IO - speech.speech.speakTypedCharacters (04:12:27.970) - MainThread (31328):
+typed word: condensation
+IO - speech.speech.speak (04:12:27.987) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'Question 3. Rain, snow, sleet and hail are all kinds of (blank)', 'grouping', CancellableSpeech (still valid)]
+IO - speech.speech.speak (04:12:27.994) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'Your answer (the blank)', 'edit', CancellableSpeech (still valid), 'blank']
+IO - inputCore.InputManager.executeGesture (04:12:28.913) - winInputHook (24484):
+Input: kb(desktop):p
+IO - speech.speech.speak (04:12:28.939) - MainThread (31328):
+Speaking [CharacterModeCommand(True), LangChangeCommand ('en'), 'p', EndUtteranceCommand(), CharacterModeCommand(False)]
+IO - inputCore.InputManager.executeGesture (04:12:29.109) - winInputHook (24484):
+Input: kb(desktop):r
+IO - speech.speech.speak (04:12:29.119) - MainThread (31328):
+Speaking [CharacterModeCommand(True), LangChangeCommand ('en'), 'r', EndUtteranceCommand(), CharacterModeCommand(False)]
+IO - inputCore.InputManager.executeGesture (04:12:29.281) - winInputHook (24484):
+Input: kb(desktop):e
+IO - speech.speech.speak (04:12:29.296) - MainThread (31328):
+Speaking [CharacterModeCommand(True), LangChangeCommand ('en'), 'e', EndUtteranceCommand(), CharacterModeCommand(False)]
+IO - inputCore.InputManager.executeGesture (04:12:29.452) - winInputHook (24484):
+Input: kb(desktop):c
+IO - speech.speech.speak (04:12:29.466) - MainThread (31328):
+Speaking [CharacterModeCommand(True), LangChangeCommand ('en'), 'c', EndUtteranceCommand(), CharacterModeCommand(False)]
+IO - inputCore.InputManager.executeGesture (04:12:29.640) - winInputHook (24484):
+Input: kb(desktop):i
+IO - speech.speech.speak (04:12:29.658) - MainThread (31328):
+Speaking [CharacterModeCommand(True), LangChangeCommand ('en'), 'i', EndUtteranceCommand(), CharacterModeCommand(False)]
+IO - inputCore.InputManager.executeGesture (04:12:29.813) - winInputHook (24484):
+Input: kb(desktop):p
+IO - speech.speech.speak (04:12:29.844) - MainThread (31328):
+Speaking [CharacterModeCommand(True), LangChangeCommand ('en'), 'p', EndUtteranceCommand(), CharacterModeCommand(False)]
+IO - inputCore.InputManager.executeGesture (04:12:29.999) - winInputHook (24484):
+Input: kb(desktop):i
+IO - speech.speech.speak (04:12:30.016) - MainThread (31328):
+Speaking [CharacterModeCommand(True), LangChangeCommand ('en'), 'i', EndUtteranceCommand(), CharacterModeCommand(False)]
+IO - inputCore.InputManager.executeGesture (04:12:30.170) - winInputHook (24484):
+Input: kb(desktop):t
+IO - speech.speech.speak (04:12:30.201) - MainThread (31328):
+Speaking [CharacterModeCommand(True), LangChangeCommand ('en'), 't', EndUtteranceCommand(), CharacterModeCommand(False)]
+IO - inputCore.InputManager.executeGesture (04:12:30.357) - winInputHook (24484):
+Input: kb(desktop):a
+IO - speech.speech.speak (04:12:30.366) - MainThread (31328):
+Speaking [CharacterModeCommand(True), LangChangeCommand ('en'), 'a', EndUtteranceCommand(), CharacterModeCommand(False)]
+IO - inputCore.InputManager.executeGesture (04:12:30.544) - winInputHook (24484):
+Input: kb(desktop):t
+IO - speech.speech.speak (04:12:30.560) - MainThread (31328):
+Speaking [CharacterModeCommand(True), LangChangeCommand ('en'), 't', EndUtteranceCommand(), CharacterModeCommand(False)]
+IO - inputCore.InputManager.executeGesture (04:12:30.741) - winInputHook (24484):
+Input: kb(desktop):i
+IO - speech.speech.speak (04:12:30.771) - MainThread (31328):
+Speaking [CharacterModeCommand(True), LangChangeCommand ('en'), 'i', EndUtteranceCommand(), CharacterModeCommand(False)]
+IO - inputCore.InputManager.executeGesture (04:12:30.925) - winInputHook (24484):
+Input: kb(desktop):o
+IO - speech.speech.speak (04:12:30.956) - MainThread (31328):
+Speaking [CharacterModeCommand(True), LangChangeCommand ('en'), 'o', EndUtteranceCommand(), CharacterModeCommand(False)]
+IO - inputCore.InputManager.executeGesture (04:12:31.096) - winInputHook (24484):
+Input: kb(desktop):n
+IO - speech.speech.speak (04:12:31.128) - MainThread (31328):
+Speaking [CharacterModeCommand(True), LangChangeCommand ('en'), 'n', EndUtteranceCommand(), CharacterModeCommand(False)]
+IO - inputCore.InputManager.executeGesture (04:12:32.197) - winInputHook (24484):
+Input: kb(desktop):tab
+IO - speech.speech.speakTypedCharacters (04:12:32.216) - MainThread (31328):
+typed word: precipitation
+IO - speech.speech.speak (04:12:32.233) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'Part B: Choose one answer', 'region', CancellableSpeech (still valid)]
+IO - speech.speech.speak (04:12:32.235) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'Question 4. Where is most of the water on Earth found?', 'grouping', CancellableSpeech (still valid)]
+IO - speech.speech.speak (04:12:32.237) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'A. Rivers', 'radio button', 'not checked', '1 of 4', CancellableSpeech (still valid)]
+IO - inputCore.InputManager.executeGesture (04:12:33.165) - winInputHook (24484):
+Input: kb(desktop):downArrow
+IO - speech.speech.speak (04:12:33.193) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'B. Oceans', 'radio button', 'checked', '2 of 4', CancellableSpeech (still valid)]
+IO - inputCore.InputManager.executeGesture (04:12:34.134) - winInputHook (24484):
+Input: kb(desktop):space
+IO - inputCore.InputManager.executeGesture (04:12:35.148) - winInputHook (24484):
+Input: kb(desktop):NVDA+tab
+IO - speech.speech.speak (04:12:35.152) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'B. Oceans', 'radio button', 'focused', 'checked', '2 of 4']
+IO - inputCore.InputManager.executeGesture (04:12:36.171) - winInputHook (24484):
+Input: kb(desktop):tab
+IO - speech.speech.speak (04:12:36.218) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'Question 5. What gives the water cycle its energy?', 'grouping', CancellableSpeech (still valid)]
+IO - speech.speech.speak (04:12:36.219) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'A. The Moon', 'radio button', 'not checked', '1 of 4', CancellableSpeech (still valid)]
+IO - inputCore.InputManager.executeGesture (04:12:37.148) - winInputHook (24484):
+Input: kb(desktop):tab
+IO - speech.speech.speak (04:12:37.185) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'Question 6. True or false: Plants release water vapour through their leaves.', 'grouping', CancellableSpeech (still valid)]
+IO - speech.speech.speak (04:12:37.188) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'True', 'radio button', 'not checked', '1 of 2', CancellableSpeech (still valid)]
+IO - inputCore.InputManager.executeGesture (04:12:38.120) - winInputHook (24484):
+Input: kb(desktop):space
+IO - speech.speech.speak (04:12:38.227) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'checked']
+IO - inputCore.InputManager.executeGesture (04:12:39.110) - winInputHook (24484):
+Input: kb(desktop):tab
+IO - speech.speech.speak (04:12:39.150) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'Part C: Explain', 'region', CancellableSpeech (still valid)]
+IO - speech.speech.speak (04:12:39.152) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'Question 7. Describe one way the water cycle affects the weather where you live.', 'grouping', CancellableSpeech (still valid)]
+IO - speech.speech.speak (04:12:39.158) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'Your answer', 'edit', 'multi line', CancellableSpeech (still valid), 'blank']
+IO - inputCore.InputManager.executeGesture (04:12:40.091) - winInputHook (24484):
+Input: kb(desktop):tab
+IO - speech.speech.speak (04:12:40.129) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'Question 8. Look at the diagram. Name the step shown by each arrow.', 'grouping', CancellableSpeech (still valid)]
+IO - speech.speech.speak (04:12:40.135) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'Arrow 1', 'edit', 'This question refers to a picture that was not described. A teacher or helper can add a description in step 2.', CancellableSpeech (still valid), 'blank']
+IO - inputCore.InputManager.executeGesture (04:12:41.078) - winInputHook (24484):
+Input: kb(desktop):tab
+IO - speech.speech.speak (04:12:41.128) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'Arrow 2', 'edit', 'This question refers to a picture that was not described. A teacher or helper can add a description in step 2.', CancellableSpeech (still valid), 'blank']
+IO - inputCore.InputManager.executeGesture (04:12:42.076) - winInputHook (24484):
+Input: kb(desktop):tab
+IO - speech.speech.speak (04:12:42.117) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'Download my answers (.txt)', 'button']
+IO - speech.speech.speak (04:12:42.119) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'Browse mode']
+IO - inputCore.InputManager.executeGesture (04:12:43.038) - winInputHook (24484):
+Input: kb(desktop):enter
+IO - speech.speech.speak (04:12:43.185) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'Downloading, my-answers (1).txt, 732 bytes']
+IO - speech.speech.speak (04:12:43.370) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'Downloads completed. Press Ctrl+J to go to Downloads.']
+IO - inputCore.InputManager.executeGesture (04:12:46.567) - winInputHook (24484):
+Input: kb(desktop):NVDA+tab
+IO - speech.speech.speak (04:12:46.579) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'Download my answers (.txt)', 'button', 'focused']
+IO - inputCore.InputManager.executeGesture (04:12:47.636) - winInputHook (24484):
+Input: kb(desktop):shift+tab
+IO - speech.speech.speak (04:12:47.704) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'The Water Cycle', 'form landmark', CancellableSpeech (still valid)]
+IO - speech.speech.speak (04:12:47.705) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'Part C: Explain', 'region', CancellableSpeech (still valid)]
+IO - speech.speech.speak (04:12:47.707) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'Question 8. Look at the diagram. Name the step shown by each arrow.', 'grouping', CancellableSpeech (still valid)]
+IO - speech.speech.speak (04:12:47.711) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'Arrow 2', 'edit', 'This question refers to a picture that was not described. A teacher or helper can add a description in step 2.', CancellableSpeech (still valid), 'blank']
+IO - speech.speech.speak (04:12:47.715) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'Focus mode']
+IO - inputCore.InputManager.executeGesture (04:12:48.710) - winInputHook (24484):
+Input: kb(desktop):shift+tab
+IO - speech.speech.speak (04:12:48.747) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'Arrow 1', 'edit', 'This question refers to a picture that was not described. A teacher or helper can add a description in step 2.', CancellableSpeech (still valid), 'blank']
+IO - inputCore.InputManager.executeGesture (04:12:49.816) - winInputHook (24484):
+Input: kb(desktop):shift+tab
+IO - speech.speech.speak (04:12:49.875) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'Question 7. Describe one way the water cycle affects the weather where you live.', 'grouping', CancellableSpeech (still valid)]
+IO - speech.speech.speak (04:12:49.881) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'Your answer', 'edit', 'multi line', CancellableSpeech (still valid), 'blank']
+IO - inputCore.InputManager.executeGesture (04:12:50.902) - winInputHook (24484):
+Input: kb(desktop):shift+tab
+IO - speech.speech.speak (04:12:50.937) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'Part B: Choose one answer', 'region', CancellableSpeech (still valid)]
+IO - speech.speech.speak (04:12:50.939) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'Question 6. True or false: Plants release water vapour through their leaves.', 'grouping', CancellableSpeech (still valid)]
+IO - speech.speech.speak (04:12:50.941) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'True', 'radio button', 'checked', '1 of 2', CancellableSpeech (still valid)]
+IO - inputCore.InputManager.executeGesture (04:12:51.960) - winInputHook (24484):
+Input: kb(desktop):shift+tab
+IO - speech.speech.speak (04:12:52.000) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'Question 5. What gives the water cycle its energy?', 'grouping', CancellableSpeech (still valid)]
+IO - speech.speech.speak (04:12:52.002) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'A. The Moon', 'radio button', 'not checked', '1 of 4', CancellableSpeech (still valid)]
+IO - inputCore.InputManager.executeGesture (04:12:53.051) - winInputHook (24484):
+Input: kb(desktop):shift+tab
+IO - speech.speech.speak (04:12:53.090) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'Question 4. Where is most of the water on Earth found?', 'grouping', CancellableSpeech (still valid)]
+IO - speech.speech.speak (04:12:53.092) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'B. Oceans', 'radio button', 'checked', '2 of 4', CancellableSpeech (still valid)]
+IO - inputCore.InputManager.executeGesture (04:12:54.129) - winInputHook (24484):
+Input: kb(desktop):shift+tab
+IO - speech.speech.speak (04:12:54.182) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'Part A: Fill in the blanks', 'region', CancellableSpeech (still valid)]
+IO - speech.speech.speak (04:12:54.184) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'Question 3. Rain, snow, sleet and hail are all kinds of (blank)', 'grouping', CancellableSpeech (still valid)]
+IO - speech.speech.speak (04:12:54.186) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'Your answer (the blank)', 'edit', CancellableSpeech (still valid), 'selected precipitation']
+IO - inputCore.InputManager.executeGesture (04:12:55.216) - winInputHook (24484):
+Input: kb(desktop):shift+tab
+IO - speech.speech.speak (04:12:55.248) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'Question 2. Water vapour cools high in the sky and forms clouds. This is called', 'grouping', CancellableSpeech (still valid)]
+IO - speech.speech.speak (04:12:55.251) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'Your answer', 'edit', CancellableSpeech (still valid), 'selected condensation']
+IO - inputCore.InputManager.executeGesture (04:12:56.259) - winInputHook (24484):
+Input: kb(desktop):shift+tab
+IO - speech.speech.speak (04:12:56.295) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'Question 1. When the sun heats water in oceans and lakes, the water turns into vapour. This is called', 'grouping', CancellableSpeech (still valid)]
+IO - speech.speech.speak (04:12:56.299) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'Your answer', 'edit', CancellableSpeech (still valid), 'selected evaporation']
+IO - inputCore.InputManager.executeGesture (04:12:57.302) - winInputHook (24484):
+Input: kb(desktop):shift+tab
+IO - speech.speech.speak (04:12:57.342) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'Date', 'edit', CancellableSpeech (still valid), 'blank']
+IO - inputCore.InputManager.executeGesture (04:12:58.342) - winInputHook (24484):
+Input: kb(desktop):f5
+IO - speech.speech.speak (04:12:58.456) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'Loading page']
+IO - speech.speech.speak (04:12:58.457) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'Loading complete']
+IO - speech.speech.speak (04:12:58.476) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'Browse mode']
+IO - speech.speech.speak (04:12:58.478) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'Answerable', CancellableSpeech (still valid)]
+IO - speech.speech.speak (04:12:58.478) - MainThread (31328):
+Speaking [CallbackCommand(name=say-all:stop)]
+DEBUGWARNING - RPC process 8244 (msedge.exe) (04:12:58.485) - Dummy-69 (19936):
+Thread 31140, build\x86_64\vbufBase\storage.cpp, VBufStorage_buffer_t::findNodeByAttributes, 979:
+ offset 911 is past end of buffer, returning NULL
+
+DEBUGWARNING - RPC process 8244 (msedge.exe) (04:12:58.494) - Dummy-70 (19936):
+Thread 31140, build\x86_64\vbufBase\storage.cpp, VBufStorage_buffer_t::locateTextFieldNodeAtOffset, 871:
+Offset 911 out of range. Returnning NULL
+
+DEBUGWARNING - RPC process 8244 (msedge.exe) (04:12:58.504) - Dummy-71 (19936):
+Thread 31140, build\x86_64\vbufBase\storage.cpp, VBufStorage_buffer_t::locateControlFieldNodeAtOffset, 891:
+Could not locate node at offset, returning NULL
+
+IO - inputCore.InputManager.executeGesture (04:13:07.389) - winInputHook (24484):
+Input: kb(desktop):control+home
+IO - speech.speech.speak (04:13:07.392) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'same page', 'link', 'Skip to the main content']
+IO - inputCore.InputManager.executeGesture (04:13:08.397) - winInputHook (24484):
+Input: kb(desktop):tab
+IO - speech.speech.speak (04:13:08.451) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'main landmark', 'Step 1. Load the worksheet', 'region', 'Choose a photo or scan of the worksheet (JPG or PNG): No file chosen', 'button']
+IO - inputCore.InputManager.executeGesture (04:13:09.362) - winInputHook (24484):
+Input: kb(desktop):tab
+IO - speech.speech.speak (04:13:09.401) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'Try the sample scan', 'button']
+IO - inputCore.InputManager.executeGesture (04:13:10.339) - winInputHook (24484):
+Input: kb(desktop):tab
+IO - speech.speech.speak (04:13:10.369) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'Try the sample phone photo', 'button']
+IO - inputCore.InputManager.executeGesture (04:13:11.313) - winInputHook (24484):
+Input: kb(desktop):tab
+IO - speech.speech.speak (04:13:11.353) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'Paste or type the text instead', 'button']
+IO - inputCore.InputManager.executeGesture (04:13:12.269) - winInputHook (24484):
+Input: kb(desktop):enter
+IO - speech.speech.speak (04:13:12.337) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'Step 2. Check the text', 'region', CancellableSpeech (still valid)]
+IO - speech.speech.speak (04:13:12.342) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'Worksheet text (you can edit it)', 'edit', 'multi line', 'Fix anything that was misread. Each question starts with a number and a full stop. Options start with A, B, C. Write ____ for a blank. If a question refers to a picture, add a line under it like [Figure: what the picture shows].', CancellableSpeech (still valid), 'blank']
+IO - speech.speech.speak (04:13:12.346) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'Focus mode']
+IO - inputCore.InputManager.executeGesture (04:13:14.313) - winInputHook (24484):
+Input: kb(desktop):control+a
+IO - inputCore.InputManager.executeGesture (04:13:15.331) - winInputHook (24484):
+Input: kb(desktop):delete
+IO - speech.speech.speak (04:13:15.461) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'blank']
+IO - inputCore.InputManager.executeGesture (04:13:16.316) - winInputHook (24484):
+Input: kb(desktop):tab
+IO - speech.speech.speak (04:13:16.367) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'Update the worksheet', 'button']
+IO - speech.speech.speak (04:13:16.369) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'Browse mode']
+IO - inputCore.InputManager.executeGesture (04:13:17.281) - winInputHook (24484):
+Input: kb(desktop):enter
+IO - speech.speech.speak (04:13:17.329) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'Worksheet ready: 0 questions, 0 answer controls, 1 thing to check. ']
+IO - speech.speech.speak (04:13:17.351) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'Step 3. Answer the worksheet', 'region', 'Things to check', 'grouping', 'Things to check', 'heading', 'level 3']
+IO - inputCore.InputManager.executeGesture (04:13:20.779) - winInputHook (24484):
+Input: kb(desktop):upArrow
+IO - speech.speech.speak (04:13:20.784) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'out of grouping', 'heading', 'level 2', 'Step 3. Answer the worksheet']
+IO - inputCore.InputManager.executeGesture (04:13:21.743) - winInputHook (24484):
+Input: kb(desktop):upArrow
+IO - speech.speech.speak (04:13:21.745) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'out of region', 'region', 'button', 'Update the worksheet']
+IO - inputCore.InputManager.executeGesture (04:13:22.725) - winInputHook (24484):
+Input: kb(desktop):upArrow
+IO - speech.speech.speak (04:13:22.729) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'edit', 'multi line']
+IO - inputCore.InputManager.executeGesture (04:13:23.688) - winInputHook (24484):
+Input: kb(desktop):upArrow
+IO - speech.speech.speak (04:13:23.696) - MainThread (31328):
+Speaking [LangChangeCommand ('en'), 'out of edit', 'Worksheet text (you can edit it)']
+INFO - core.main (04:13:24.993) - MainThread (31328):
+Exiting
+INFO - __main__ (04:13:25.229) - MainThread (31328):
+NVDA exit

@@ -1,0 +1,62 @@
+{
+  "date": "2026-11-29T11:25:18.023Z",
+  "base": "https://answerable-accessed.vercel.app/",
+  "engines": {
+    "firefox": {
+      "ok": false,
+      "version": "146.0.1",
+      "axe_start": [],
+      "read_ms": 7273,
+      "status": "Worksheet ready: 8 questions, 18 answer controls, 1 thing to check. Step 2 shows the text I found. Please check it.",
+      "announcements": [
+        "Reading the sample phone photo. This runs on your device and can take a little while.",
+        "Preparing the text reader. The first time this downloads about 7 MB.",
+        "Reading the sample phone photo: 0 percent.",
+        "Reading the sample phone photo: 25 percent.",
+        "Reading the sample phone photo: 50 percent.",
+        "Worksheet ready: 8 questions, 18 answer controls, 1 thing to check. Step 2 shows the text I found. Please check it."
+      ],
+      "focus_after_reading": "step2-h",
+      "questions": 8,
+      "controls": 18,
+      "unlabelled": 0,
+      "headings": 5,
+      "axe_worksheet": [],
+      "aria": {
+        "named_groups": 8,
+        "textboxes": 8,
+        "radios": 10
+      },
+      "keys_to_answer": 117,
+      "stops": 11,
+      "export_ok": true,
+      "focus_outline": "solid 3px",
+      "covered_stops": [
+        {
+          "walk": 1,
+          "stop": 16,
+          "id": "sample-photo",
+          "hidden_px": 10,
+          "of_px": 51
+        },
+        {
+          "walk": 6,
+          "stop": 17,
+          "id": "sample-scan",
+          "hidden_px": 10,
+          "of_px": 51
+        },
+        {
+          "walk": 10,
+          "stop": 16,
+          "id": "sample-photo",
+          "hidden_px": 10,
+          "of_px": 51
+        }
+      ],
+      "backward_walks": 12,
+      "backward_stops_covered": 3,
+      "error": "status box covers a focused control\n\n3 !== 0\n"
+    }
+  }
+}
